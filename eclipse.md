@@ -4,10 +4,11 @@ You will need Eclipse 3.7 or later, as well as the Android SDK (Version
 10 or later) and ADT (Version 15 or later), properly installed and configured.  Earlier versions of Eclipse don't always seem to get along with the Android development tools.
 
 In order to set up Pd for Android, open a shell, go to the directory where you want to put your Android projects (stay away from any workspace directories of Eclipse), and perform the following steps:
-    git clone git://github.com/libpd/pd-for-android.git
-    cd pd-for-android
-    git submodule init
-    git submodule update
+
+        git clone git://github.com/libpd/pd-for-android.git
+        cd pd-for-android
+        git submodule init
+        git submodule update
 
 After cloning the repositories, import the desired projects into Eclipse by choosing *Import* under *File*, then choose *Existing Projects into Workspace* under *General*.  (Do **not** use the *New Project* menu item.)  Under *Select root directory*, choose your pd-for-android directory, the click on *Finish*.
 
