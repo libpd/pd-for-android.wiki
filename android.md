@@ -180,7 +180,7 @@ Here are some code snippets to help get you started with playing Pd patches in y
 	   Later we'll hook this up to a named receiver. */
 	private final PdListener myListener = new PdListener() {
 	  @Override
-	  public void receiveMessage(String symbol, Object... args) {
+	  public void receiveMessage(String source, String symbol, Object... args) {
 	    Log.i("receiveMessage symbol:", symbol);
 	    for (Object arg: args) {
 	      Log.i("receiveMessage atom:", arg.toString());
@@ -190,22 +190,22 @@ Here are some code snippets to help get you started with playing Pd patches in y
 	  /* What to do when we receive a list from Pd. In this example
 	     we're collecting the list from Pd and outputting each atom */
 	  @Override
-	  public void receiveList(Object... args) {
+	  public void receiveList(String source, Object... args) {
 	    for (Object arg: args) {
 	      Log.i("receiveList atom:", arg.toString());
 	    }
 	  }
 
 	  /* When we receive a symbol from Pd */
-	  @Override public void receiveSymbol(String symbol) {
+	  @Override public void receiveSymbol(String source, String symbol) {
 	    Logie("receiveSymbol", symbol);
 	  }
 	  /* When we receive a float from Pd */
-	  @Override public void receiveFloat(float x) {
+	  @Override public void receiveFloat(String source, float x) {
 	    Log.i("receiveFloat", x.toString());
 	  }
 	  /* When we receive a bang from Pd */
-	  @Override public void receiveBang() {
+	  @Override public void receiveBang(String source) {
 	    Log.i("receiveBang", "bang!");
 	  }
 	};
