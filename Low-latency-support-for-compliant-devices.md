@@ -4,7 +4,7 @@ As is its wont, Pd for Android papers over all those complexities as much as pos
 
 ## Configuring audio for low latency
 
-The class `org.puredata.android.io.AudioParameters` provides the recommended parameters. From the point of view of most app developers, the most important methods are `init` and `suggestSampleRate`. The AudioParameters class must be explicitly initialized. The PdService class does this on creation, so you won't have to worry about this if you only use AudioParameters after binding to PdService. If you aren't using PdService, or if you want to use AudioParameters before binding to PdService, you need to call `AudioParameters.init(this)` early in the life of your activity. The `init` method is safe to call more than once, and so it won't hurt initialize AudioParameters just in case.
+The class `org.puredata.android.io.AudioParameters` recommends audio parameters. From the point of view of most app developers, the most important methods are `init` and `suggestSampleRate`. The AudioParameters class must be explicitly initialized. The PdService class does this on creation, so you won't have to worry about this if you only use AudioParameters after binding to PdService. If you aren't using PdService, or if you want to use AudioParameters before binding to PdService, you need to call `AudioParameters.init(this)` early in the life of your activity. The `init` method is safe to call more than once, and so it won't hurt initialize AudioParameters just in case.
 
 If you access AudioParameters before it has been initialized, then it will initialize itself with default parameters. Those parameters are perfectly safe to use, but they won't enable the low-latency track.
 
