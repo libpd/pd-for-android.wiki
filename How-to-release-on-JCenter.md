@@ -37,7 +37,7 @@ Execution failed for task ':PdCore:bintrayUpload'.
 Right... It should be 'pd-core' not 'PdCore' :disappointed: 
 
 So until this is fixed the work around I used is to:
-- Rename the pom file you find at ```PdCore/build/poms/pom-default.xml``` to ```pd-core-1.0.0-rc2.pom```
+- Rename the pom file you find at ```PdCore/build/poms/pom-default.xml``` to ```pd-core-[Enter artifactId here].pom```
 - Go to the [maven repository](https://bintray.com/pd-for-android/maven/pd-for-android/view) on Bintray and upload this file. Bintray will suggest the right path and you should take it.
 - Publish the new version on Bintray.
 - Update the documentation.
