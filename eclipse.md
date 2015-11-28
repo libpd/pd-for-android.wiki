@@ -1,3 +1,8 @@
+# DEPRECATED : Please use Android Studio instead of Eclipse!
+If you're not convinced why, please read [this](http://android-developers.blogspot.de/2015/06/an-update-on-eclipse-android-developer.html).
+
+------
+
 # Android development with Eclipse
 
 You will need Eclipse 3.7 or later, as well as the Android SDK (Version
