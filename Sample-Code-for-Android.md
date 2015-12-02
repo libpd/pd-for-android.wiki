@@ -1,8 +1,6 @@
-# Sample code for Android
+Some code snippets to help get you started with playing Pd patches in your Android applications.
 
-Here are some code snippets to help get you started with playing Pd patches in your Android applications.
-
-## Unpacking patches
+# Unpacking patches
 
 	String patchDir = "/sdcard/mypatches";
 	try {
@@ -20,7 +18,7 @@ Here are some code snippets to help get you started with playing Pd patches in y
 	PdBase.addToSearchPath(patchDir);
 
 
-## Launching Pd
+# Launching Pd
 
 	/* synchronize on this lock whenever you access pdService */
 	private final Object lock = new Object();
@@ -70,7 +68,7 @@ Here are some code snippets to help get you started with playing Pd patches in y
 	}
 
 
-## Starting and stopping Pd audio
+# Starting and stopping Pd audio
 
 	/* this is where we'll save the handle of the Pd patch */
 	int patch = 0;
@@ -136,7 +134,7 @@ Here are some code snippets to help get you started with playing Pd patches in y
 	}
 
 
-## Shutting Pd down
+# Shutting Pd down
 
 	private void cleanup() {
 	  synchronized(lock) {
@@ -165,7 +163,7 @@ Here are some code snippets to help get you started with playing Pd patches in y
 	}
 
 
-## Receiving messages from Pd
+# Receiving messages from Pd
 
 	/* We'll use this to catch print statements from Pd
 	   when the user has a [print] object */
@@ -210,7 +208,7 @@ Here are some code snippets to help get you started with playing Pd patches in y
 	  }
 	};
 
-## Sending messages into Pd
+# Sending messages into Pd
 
 	/* Here is an example of how to send a bang to Pd from Java,
 	   for example to send to [r hello] you would invoke x.sendBang("hello") */
@@ -238,7 +236,7 @@ Here are some code snippets to help get you started with playing Pd patches in y
 	}
 
 
-## Miscellaneous
+# Miscellaneous
 
 	/* this is a useful method for making sure that your app does the correct
 	   thing when a phone call comes in; call this once during the setup of
