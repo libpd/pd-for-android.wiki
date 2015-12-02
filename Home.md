@@ -1,5 +1,6 @@
-# Welcome to the pd-for-android wiki!
+# Welcome to the pd-for-android Wiki!
 
-* [libpd library wiki](/libpd/libpd/wiki)
-* [Sample code for Android](/libpd/pd-for-android/wiki/android)
-* [Low-latency support for compliant devices](/libpd/pd-for-android/wiki/Low-latency-support-for-compliant-devices)
+* [libpd Wiki](/libpd/libpd/wiki)
+* [[Sample Code for Android]]
+* [[Low latency support for compliant devices]]
+* [[How to release on JCenter]]
