@@ -11,7 +11,7 @@ bintray.apikey=myApiKey
 ```
 
 - Update the version in the [PdCore build.gradle](https://github.com/tkirshboim/pd-for-android/blob/master/PdCore/build.gradle)
-- In the repository folder run ```./gradlew clean bintrayUpload```
+- In the repository folder run ```./gradlew clean PdCore:bintrayUpload```
 
 At this point you could almost be done, however it seems that currently [the Bintray gradle plugin uses the project name to upload the pom file](https://github.com/bintray/gradle-bintray-plugin/issues/81) which in our case is a problem because the gradle module is called 'PdCore' but the maven artifact is 'pd-core'..
 
