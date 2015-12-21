@@ -4,4 +4,6 @@ The latest version of libpd (as of 12/28/2012) includes Jan's patch, which cause
 
 Consequently, I have removed a few hacks that only served to support the old, awkward way of deploying externals. This may break existing projects that use their own externals, but I believe the disruption will be minor and worth the payoff. The result is a much cleaner design that everybody will benefit from.
 
-For an example of how to use externals in an Android project, check out the [JNI folder of the ScenePlayer sample project](https://github.com/libpd/pd-for-android/tree/master/ScenePlayer/jni), especially Android.mk. That's all it takes to include externals; there's no need to do anything on the Java side.
+**Update from 21.12.2015**
+
+For an example of how to use externals in an Android project, check out the [JNI folder of the PdTest sample project](https://github.com/libpd/pd-for-android/tree/master/PdTest/jni), especially Android.mk, as well as the [build.gradle](https://github.com/libpd/pd-for-android/tree/master/PdTest/build.gradle) of that project, to see the changes that you should make to your build file. That's all it takes to include externals; there's no need to do anything on the Java side.
