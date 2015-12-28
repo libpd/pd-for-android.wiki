@@ -4,3 +4,6 @@ When using Proguard to make an obfuscated release build, adding the following tw
 -keep class org.puredata.** { *; }
 -keep class com.noisepages.nettoyeur.** { *; }
 ```
+
+
+See the [PdTest sample app](https://github.com/libpd/pd-for-android/tree/master/PdTest) for an example.
