@@ -10,7 +10,7 @@ bintray.user=myUser
 bintray.apikey=myApiKey
 ```
 
-- Update the version in the [PdCore build.gradle](https://github.com/tkirshboim/pd-for-android/blob/master/PdCore/build.gradle)
+- Update the version in the [pd-core build.gradle](https://github.com/tkirshboim/pd-for-android/blob/master/PdCore/build.gradle)
 - In the repository folder run ```./gradlew clean pd-core:bintrayUpload```
 
 Hurra! You've just released a new version! :tada: 
