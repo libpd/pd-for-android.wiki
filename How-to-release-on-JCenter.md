@@ -4,7 +4,7 @@ This page is for the project contributors and for documentation purposes.
 
 In order to release a new version of the [library on JCenter](https://bintray.com/pd-for-android/maven/pd-for-android/view):
 
-- If you have not yet done it, add you Bintray username and API Key to your ```~/.gradle/gradle.properties``` file as follows:
+- If you have not yet done it, add you Bintray username and API Key to your ```~/.gradle/local.properties``` file as follows:
 ```
 bintray.user=myUser
 bintray.apikey=myApiKey
