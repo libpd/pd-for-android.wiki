@@ -13,6 +13,7 @@ bintray.apikey=myApiKey
 - Update the version in the [PdCore build.gradle](https://github.com/tkirshboim/pd-for-android/blob/master/PdCore/build.gradle)
 - In the repository folder run ```./gradlew clean PdCore:bintrayUpload```
 - Publish the new version on Bintray.
+- Create [a release](https://github.com/libpd/pd-for-android/releases) on Github and add the release `.aar` to it. 
 - Update the documentation.
 
 Hurra! You've just released a new version! :tada: 
